@@ -1,0 +1,4 @@
+Contact: https://vincenthamel.com/#contact
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: fr, en
+Canonical: https://vincenthamel.com/.well-known/security.txt
