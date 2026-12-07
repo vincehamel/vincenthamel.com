@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vincenthamel.com/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://vincenthamel.com/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://vincenthamel.com/en"/>
@@ -10,11 +10,27 @@
   </url>
   <url>
     <loc>https://vincenthamel.com/en</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://vincenthamel.com/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://vincenthamel.com/en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vincenthamel.com/"/>
+  </url>
+  <url>
+    <loc>https://vincenthamel.com/cfo-temps-partiel</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://vincenthamel.com/cfo-temps-partiel"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vincenthamel.com/fractional-cfo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincenthamel.com/cfo-temps-partiel"/>
+  </url>
+  <url>
+    <loc>https://vincenthamel.com/fractional-cfo</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://vincenthamel.com/cfo-temps-partiel"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vincenthamel.com/fractional-cfo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vincenthamel.com/cfo-temps-partiel"/>
   </url>
   <url>
     <loc>https://vincenthamel.com/simone</loc>
